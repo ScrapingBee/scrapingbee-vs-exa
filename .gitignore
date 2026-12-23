@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw run output: large, and may contain third-party page content.
+results/
+!results/.gitkeep
+results.zip
